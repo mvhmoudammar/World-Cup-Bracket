@@ -1,0 +1,251 @@
+:root {
+    --card-bg: #ffffff;
+    --primary-color: #1a252f; /* كحلي الهوية */
+    --accent-color: #9c27b0;  /* بنفسجي مونديال 2026 */
+    --winner-bg: #e3c57f;     /* ذهبي الكأس */
+    --winner-border: #1a252f;
+    --text-main: #2c3e50;
+    --line-color: #ffffff; 
+    --green-qualify: #00ff87; /* أخضر 2026 نيون */
+    --yellow-third: #ffd700;
+}
+
+body {
+    background-color: var(--primary-color);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    /* ده السطر المسئول عن Transition الخلفية الناعم */
+    transition: background-image 0.8s ease-in-out;
+}
+
+/* الكلاسات اللي الـ JS بيبدلها لتغيير الخلفية */
+.bg-vibrant {
+    /* هنا حطينا اسم صورتك 2.webp */
+    background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('images/2.webp');
+}
+
+.bg-pitch {
+    /* غيرنا الصورة لـ 3.avif وخفينا التعتيم سنة صغيرة (0.8) عشان الكأس يظهر بوضوح وجمال في النص */
+    background-image: linear-gradient(rgba(15, 23, 42, 0.80), rgba(15, 23, 42, 0.80)), url('images/3.avif');
+}
+
+/* ====== شريط التنقل ====== */
+.top-nav {
+    background-color: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    position: sticky; top: 0; z-index: 100;
+}
+
+.nav-container {
+    max-width: 1400px; margin: 0 auto; padding: 10px 40px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+
+.nav-logo {
+    height: 50px; /* حجم اللوجو */
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+}
+
+.nav-buttons { display: flex; gap: 15px; }
+
+.nav-btn {
+    background: transparent; color: #bdc3c7; border: 2px solid transparent;
+    padding: 8px 20px; font-size: 15px; font-weight: bold;
+    cursor: pointer; border-radius: 20px; transition: 0.4s;
+}
+
+.nav-btn.active, .nav-btn:hover {
+    color: #fff; background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+.container { padding: 40px; max-width: 1400px; margin: 0 auto; }
+
+/* ====== التحكم في الصفحات ====== */
+.page-section { display: none; }
+.page-section.active-page { display: block; }
+
+.section-title {
+    text-align: center; margin-bottom: 40px; color: #ffffff; 
+    text-transform: uppercase; letter-spacing: 3px; 
+    text-shadow: 0 4px 8px rgba(0,0,0,0.6);
+}
+
+/* ====== الكروت الرياضية المنحنية ====== */
+.sport-card {
+    background: var(--card-bg);
+    /* حواف ناعمة جداً تليق مع دوائر 2026 */
+    border-radius: 20px; 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    padding: 18px;
+    position: relative;
+    border-top: 4px solid var(--accent-color); /* لمسة لون الهوية */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0; /* للأنيميشن */
+}
+.main-title-container {
+    text-align: center;
+    margin: 30px 0 50px 0;
+    padding: 20px;
+}
+
+.main-title {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 0;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    background: linear-gradient(to right, #fff, #e3c57f);
+    background-clip: text; /* standard property for compatibility */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; /* بيخلي العنوان واخد لون ذهبي */
+}
+
+.main-subtitle {
+    color: #bdc3c7;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+/* تأثير الـ Hover (الإضاءة والرفع) */
+.sport-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(156, 39, 176, 0.4); /* إضاءة بنفسجي */
+}
+
+/* الأنيميشن المتدرج (بيشتغل بالـ JS) */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== 1. صفحة المجموعات ====== */
+.groups-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 25px; margin-bottom: 40px;
+}
+.group-header {
+    background: transparent; color: var(--primary-color);
+    padding: 0 0 15px 0; margin-bottom: 15px; border-bottom: 2px solid #f0f0f0;
+    text-align: center; font-weight: 900; font-size: 18px; letter-spacing: 1px;
+}
+.team-row {
+    display: flex; align-items: center; padding: 10px 15px;
+    border-radius: 12px; margin-bottom: 8px; font-weight: 600; color: var(--primary-color);
+    background-color: #f8f9fa; transition: 0.2s;
+}
+.team-row:hover { background-color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.team-row.rank-1-2 { border-left: 6px solid var(--green-qualify); }
+.team-row.rank-3 { border-left: 6px solid var(--yellow-third); }
+.team-row.rank-4 { border-left: 6px solid #dfe6e9; color: #7f8c8d; }
+.rank-num { width: 25px; color: #95a5a6; font-size: 14px; font-weight: bold;}
+
+/* ====== 2. صفحة التوالت ====== */
+.thirds-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px;
+}
+.third-card { font-weight: 600; font-size: 16px; display: flex; justify-content: space-between; align-items: center; }
+.third-card.qualified { border-left: 6px solid var(--green-qualify); }
+.check-mark { color: var(--green-qualify); font-weight: 900; font-size: 18px; }
+.third-card.eliminated { border-left: 6px solid #bdc3c7; background-color: #f1f2f6; color: #95a5a6; border-top-color: #bdc3c7; }
+
+/* ====== 3. شجرة البطولة ====== */
+.bracket-wrapper { overflow-x: auto; padding-bottom: 40px; }
+.tournament-bracket { display: flex; justify-content: space-between; align-items: center; min-width: 1400px; }
+.bracket-half { display: flex; flex-direction: row; gap: 40px; flex: 1; }
+.right-half { flex-direction: row-reverse; }
+.round { display: flex; flex-direction: column; justify-content: space-around; gap: 20px; flex: 1; }
+.match-card { width: 190px; padding: 15px; border-top-color: var(--green-qualify); }
+.match-id { font-size: 12px; color: #95a5a6; margin-bottom: 12px; font-weight: bold; text-transform: uppercase;}
+.k-team {
+    padding: 10px 12px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; font-weight: 700;
+    display: flex; justify-content: space-between; align-items: center; background-color: #f8f9fa;
+}
+.k-team:last-child { margin-bottom: 0; }
+.k-team.winner { background-color: var(--winner-bg); color: var(--primary-color); }
+
+/* خطوط الشجرة */
+.match-card::after { content: ""; position: absolute; top: 50%; width: 20px; border-top: 2px solid var(--line-color); }
+.left-half .match-card::after { right: -20px; }
+.right-half .match-card::after { left: -20px; }
+.left-half .round:not(:last-child) .match-card:nth-child(odd)::before, .right-half .round:not(:last-child) .match-card:nth-child(odd)::before { content: ""; position: absolute; top: 50%; height: calc(50% + 10px); border-right: 2px solid var(--line-color); }
+.left-half .round:not(:last-child) .match-card:nth-child(even)::before, .right-half .round:not(:last-child) .match-card:nth-child(even)::before { content: ""; position: absolute; bottom: 50%; height: calc(50% + 10px); border-right: 2px solid var(--line-color); }
+.left-half .match-card::before { right: -20px; }
+.right-half .match-card::before { left: -20px; border-right: none; border-left: 2px solid var(--line-color); }
+.final-card::after, .final-card::before { display: none !important; }
+
+.bracket-center { margin: 0 40px; text-align: center;}
+.final-title { color: #fff; font-size: 32px; font-weight: 900; margin-bottom: 20px; text-shadow: 0 0 15px var(--winner-bg);}
+.final-card { width: 240px; transform: scale(1.15); border-top: 6px solid var(--winner-bg); box-shadow: 0 0 30px rgba(227, 197, 127, 0.4);}
+
+/* زرار الانتقال تحت */
+.btn-container { text-align: center; margin-top: 40px; }
+.glow-btn {
+    background: linear-gradient(45deg, var(--accent-color), #e91e63);
+    color: #fff; border: none; padding: 15px 40px; font-size: 18px; font-weight: 900;
+    border-radius: 30px; cursor: pointer; transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(156, 39, 176, 0.4);
+}
+.glow-btn:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 12px 25px rgba(233, 30, 99, 0.6); }
+
+/* ================== كارت البطل (CHAMPION) ================== */
+.champion-container {
+    margin-bottom: 50px; 
+    text-align: center;
+    animation: float 3s ease-in-out infinite; 
+}
+
+.champion-label {
+    color: var(--winner-bg);
+    font-size: 16px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+    font-weight: 900;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+.champion-card {
+    background: linear-gradient(135deg, #FDB931 0%, #FFD700 50%, #FDB931 100%);
+    color: var(--primary-color);
+    padding: 15px 40px;
+    border-radius: 50px; 
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.5), inset 0 2px 5px rgba(255,255,255,0.8);
+    transition: transform 0.3s ease;
+}
+
+.champion-card:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 15px 40px rgba(255, 215, 0, 0.7), inset 0 2px 5px rgba(255,255,255,0.8);
+}
+
+.champ-name {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.champ-icon, .champ-flag {
+    font-size: 30px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}

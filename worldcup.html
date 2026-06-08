@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahmoud World Cup Bracket</title>
+    <link rel="stylesheet" href="worldcup.css" />
+  </head>
+  <body class="bg-vibrant">
+    <nav class="top-nav">
+      <div class="nav-container">
+        <img
+          src="images/logo.webp"
+          alt="2026 World Cup Logo"
+          class="nav-logo"
+        />
+
+        <div class="nav-buttons">
+          <button class="nav-btn active" onclick="switchTab('groups', this)">
+            1. Group Stage
+          </button>
+          <button class="nav-btn" onclick="switchTab('thirds', this)">
+            2. Third Place
+          </button>
+          <button class="nav-btn" onclick="switchTab('bracket', this)">
+            3. Knockouts
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="main-title-container">
+        <h1 class="main-title">FIFA WORLD CUP 2026</h1>
+        <p class="main-subtitle">Official Tournament Bracket & Standings</p>
+      </div>
+
+      <section id="groups" class="page-section active-page">
+        <h2 class="section-title">Group Stage Standings</h2>
+        <div class="groups-grid">
+          <div class="sport-card">
+            <div class="group-header">Group A</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇲🇽 Mexico
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇰🇷 South Korea
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇿🇦 South Africa
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇨🇿 Czech Rep.
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group B</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇨🇭 Switzerland
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇨🇦 Canada
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇧🇦 Bosnia
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇶🇦 Qatar
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group C</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇧🇷 Brazil
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇲🇦 Morocco
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇭🇹 Haiti
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group D</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇹🇷 Turkey
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇺🇸 United States
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇦🇺 Australia
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇵🇾 Paraguay
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group E</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇩🇪 Germany
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇨🇮 Ivory Coast
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇪🇨 Ecuador
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇨🇼 Curaçao
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group F</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇳🇱 Netherlands
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇯🇵 Japan
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇸🇪 Sweden
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇹🇳 Tunisia
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group G</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇪🇬 Egypt
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇧🇪 Belgium
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇮🇷 Iran
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇳🇿 New Zealand
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group H</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇪🇸 Spain
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇺🇾 Uruguay
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇨🇻 Cape Verde
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇸🇦 Saudi Arabia
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group I</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇫🇷 France
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇸🇳 Senegal
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇮🇶 Iraq
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇳🇴 Norway
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group J</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇦🇷 Argentina
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇩🇿 Algeria
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇯🇴 Jordan
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇦🇹 Austria
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group K</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🇵🇹 Portugal
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇨🇴 Colombia
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇨🇩 DR Congo
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇺🇿 Uzbekistan
+            </div>
+          </div>
+          <div class="sport-card">
+            <div class="group-header">Group L</div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">1</span> 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England
+            </div>
+            <div class="team-row rank-1-2">
+              <span class="rank-num">2</span> 🇭🇷 Croatia
+            </div>
+            <div class="team-row rank-3">
+              <span class="rank-num">3</span> 🇬🇭 Ghana
+            </div>
+            <div class="team-row rank-4">
+              <span class="rank-num">4</span> 🇵🇦 Panama
+            </div>
+          </div>
+        </div>
+        <div class="btn-container">
+          <button
+            class="action-btn glow-btn"
+            onclick="
+              switchTab('thirds', document.querySelectorAll('.nav-btn')[1])
+            "
+          >
+            View Advancing Thirds ➔
+          </button>
+        </div>
+      </section>
+
+      <section id="thirds" class="page-section">
+        <h2 class="section-title">Best 8 Third-Place Teams</h2>
+        <div class="thirds-grid">
+          <div class="sport-card third-card qualified">
+            <span>🇿🇦 South Africa</span> <span class="check-mark">✔</span>
+          </div>
+          <div class="sport-card third-card qualified">
+            <span>🇧🇦 Bosnia & Herz.</span> <span class="check-mark">✔</span>
+          </div>
+          <div class="sport-card third-card qualified">
+            <span>🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland</span> <span class="check-mark">✔</span>
+          </div>
+          <div class="sport-card third-card qualified">
+            <span>🇪🇨 Ecuador</span> <span class="check-mark">✔</span>
+          </div>
+          <div class="sport-card third-card qualified">
+            <span>🇸🇪 Sweden</span> <span class="check-mark">✔</span>
+          </div>
+          <div class="sport-card third-card qualified">
+            <span>🇮🇶 Iraq</span> <span class="check-mark">✔</span>
+          </div>
+          <div class="sport-card third-card qualified">
+            <span>🇯🇴 Jordan</span> <span class="check-mark">✔</span>
+          </div>
+          <div class="sport-card third-card qualified">
+            <span>🇬🇭 Ghana</span> <span class="check-mark">✔</span>
+          </div>
+          <div class="sport-card third-card eliminated">
+            <span>🇦🇺 Australia</span>
+          </div>
+          <div class="sport-card third-card eliminated">
+            <span>🇮🇷 Iran</span>
+          </div>
+          <div class="sport-card third-card eliminated">
+            <span>🇨🇻 Cape Verde</span>
+          </div>
+          <div class="sport-card third-card eliminated">
+            <span>🇨🇩 DR Congo</span>
+          </div>
+        </div>
+        <div class="btn-container">
+          <button
+            class="action-btn glow-btn"
+            onclick="
+              switchTab('bracket', document.querySelectorAll('.nav-btn')[2])
+            "
+          >
+            Enter the Knockouts ➔
+          </button>
+        </div>
+      </section>
+
+      <section id="bracket" class="page-section">
+        <h2 class="section-title">Road to the Final</h2>
+        <div class="bracket-wrapper">
+          <div class="tournament-bracket">
+            <div class="bracket-half left-half">
+              <div class="round">
+                <div class="sport-card match-card">
+                  <div class="match-id">M74</div>
+                  <div class="k-team winner">
+                    🇩🇪 Germany <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇦🇺 Australia</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M77</div>
+                  <div class="k-team winner">
+                    🇫🇷 France <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇸🇪 Sweden</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M73</div>
+                  <div class="k-team winner">
+                    🇲🇽 Mexico <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇨🇦 Canada</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M75</div>
+                  <div class="k-team">🇳🇱 Netherlands</div>
+                  <div class="k-team winner">
+                    🇲🇦 Morocco <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M76</div>
+                  <div class="k-team winner">
+                    🇧🇷 Brazil <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇯🇵 Japan</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M78</div>
+                  <div class="k-team">🇨🇮 Ivory Coast</div>
+                  <div class="k-team winner">
+                    🇸🇳 Senegal <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M79</div>
+                  <div class="k-team winner">
+                    🇰🇷 South Korea <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M80</div>
+                  <div class="k-team winner">
+                    🏴󠁧󠁢󠁥󠁮󠁧󠁿 England <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇪🇨 Ecuador</div>
+                </div>
+              </div>
+              <div class="round">
+                <div class="sport-card match-card">
+                  <div class="match-id">M89</div>
+                  <div class="k-team">🇩🇪 Germany</div>
+                  <div class="k-team winner">
+                    🇫🇷 France <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M90</div>
+                  <div class="k-team">🇲🇽 Mexico</div>
+                  <div class="k-team winner">
+                    🇲🇦 Morocco <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M91</div>
+                  <div class="k-team winner">
+                    🇧🇷 Brazil <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇸🇳 Senegal</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M92</div>
+                  <div class="k-team">🇰🇷 South Korea</div>
+                  <div class="k-team winner">
+                    🏴󠁧󠁢󠁥󠁮󠁧󠁿 England <span class="check-mark">✔</span>
+                  </div>
+                </div>
+              </div>
+              <div class="round">
+                <div class="sport-card match-card">
+                  <div class="match-id">M97</div>
+                  <div class="k-team winner">
+                    🇫🇷 France <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇲🇦 Morocco</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M99</div>
+                  <div class="k-team">🇧🇷 Brazil</div>
+                  <div class="k-team winner">
+                    🏴󠁧󠁢󠁥󠁮󠁧󠁿 England <span class="check-mark">✔</span>
+                  </div>
+                </div>
+              </div>
+              <div class="round">
+                <div class="sport-card match-card">
+                  <div class="match-id">M103</div>
+                  <div class="k-team winner">
+                    🇫🇷 France <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bracket-center">
+              <div class="champion-container">
+                <div class="champion-label">WORLD CHAMPION 2026</div>
+                <div class="champion-card">
+                  <span class="champ-icon">🏆</span>
+                  <span class="champ-name">SPAIN</span>
+                  <span class="champ-flag">🇪🇸</span>
+                </div>
+              </div>
+
+              <div class="final-title">FINAL</div>
+              <div class="sport-card match-card final-card">
+                <div class="match-id">M104 • MetLife Stadium</div>
+                <div class="k-team">🇫🇷 France</div>
+                <div class="k-team winner">
+                  🇪🇸 Spain <span class="check-mark">✔</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bracket-half right-half">
+              <div class="round">
+                <div class="sport-card match-card">
+                  <div class="match-id">M81</div>
+                  <div class="k-team winner">
+                    🇹🇷 Turkey <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇧🇦 Bosnia</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M82</div>
+                  <div class="k-team winner">
+                    🇪🇬 Egypt <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇿🇦 South Africa</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M83</div>
+                  <div class="k-team">🇨🇴 Colombia</div>
+                  <div class="k-team winner">
+                    🇭🇷 Croatia <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M84</div>
+                  <div class="k-team winner">
+                    🇪🇸 Spain <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇩🇿 Algeria</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M85</div>
+                  <div class="k-team">🇨🇭 Switzerland</div>
+                  <div class="k-team winner">
+                    🇯🇴 Jordan <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M87</div>
+                  <div class="k-team winner">
+                    🇵🇹 Portugal <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇬🇭 Ghana</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M86</div>
+                  <div class="k-team winner">
+                    🇦🇷 Argentina <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇺🇾 Uruguay</div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M88</div>
+                  <div class="k-team">🇺🇸 USA</div>
+                  <div class="k-team winner">
+                    🇧🇪 Belgium <span class="check-mark">✔</span>
+                  </div>
+                </div>
+              </div>
+              <div class="round">
+                <div class="sport-card match-card">
+                  <div class="match-id">M94</div>
+                  <div class="k-team">🇹🇷 Turkey</div>
+                  <div class="k-team winner">
+                    🇪🇬 Egypt <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M93</div>
+                  <div class="k-team">🇭🇷 Croatia</div>
+                  <div class="k-team winner">
+                    🇪🇸 Spain <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M96</div>
+                  <div class="k-team">🇯🇴 Jordan</div>
+                  <div class="k-team winner">
+                    🇵🇹 Portugal <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M95</div>
+                  <div class="k-team winner">
+                    🇦🇷 Argentina <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇧🇪 Belgium</div>
+                </div>
+              </div>
+              <div class="round">
+                <div class="sport-card match-card">
+                  <div class="match-id">M98</div>
+                  <div class="k-team">🇪🇬 Egypt</div>
+                  <div class="k-team winner">
+                    🇪🇸 Spain <span class="check-mark">✔</span>
+                  </div>
+                </div>
+                <div class="sport-card match-card">
+                  <div class="match-id">M100</div>
+                  <div class="k-team winner">
+                    🇵🇹 Portugal <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇦🇷 Argentina</div>
+                </div>
+              </div>
+              <div class="round">
+                <div class="sport-card match-card">
+                  <div class="match-id">M101</div>
+                  <div class="k-team winner">
+                    🇪🇸 Spain <span class="check-mark">✔</span>
+                  </div>
+                  <div class="k-team">🇵🇹 Portugal</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="worldcup.js"></script>
+  </body>
+</html>
